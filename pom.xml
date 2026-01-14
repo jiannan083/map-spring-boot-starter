@@ -19,7 +19,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <maven.test.skip>true</maven.test.skip>
-        <okhttp.version>4.8.1</okhttp.version>
+        <okhttp.version>4.9.2</okhttp.version>
     </properties>
 
     <dependencies>
